@@ -1,0 +1,63 @@
+('C:\\Database Semester '
+ '3\\GreenGrow_maintained\\greengrow\\build\\GreenGrow\\GreenGrow.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\build\\GreenGrow\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\build\\GreenGrow\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\build\\GreenGrow\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\build\\GreenGrow\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\build\\GreenGrow\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\build\\GreenGrow\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyqt6',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyqt6.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Database Semester '
+   '3\\GreenGrow_maintained\\greengrow\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('main',
+   'C:\\Database Semester 3\\GreenGrow_maintained\\greengrow\\main.py',
+   'PYSOURCE')],
+ 'python314.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
